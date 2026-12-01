@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { useCallRequestModal } from "@/components/CallRequestModalContext";
+import { YandexReviews } from "@/components/YandexReviews";
 import { CONTACTS } from "@/data/contacts";
 
 const PhoneIcon = () => (
@@ -226,6 +227,23 @@ export function ContactsPageClient() {
               </a>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-24 bg-background">
+        <div className="container">
+          <motion.div className="text-center mb-10" {...reveal}>
+            <h2
+              className="text-[30px] sm:text-3xl md:text-4xl font-semibold text-foreground mb-4"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Отзывы
+            </h2>
+            <p className="text-foreground-muted text-base sm:text-lg max-w-2xl mx-auto">
+              Оценка и отзывы клиентов на Яндекс Картах
+            </p>
+          </motion.div>
+          <YandexReviews />
         </div>
       </section>
 

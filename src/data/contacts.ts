@@ -23,4 +23,10 @@ export const CONTACTS = {
   ],
   workingHours: "Пн–Вс: 9:00 – 21:00",
   responseNote: "Мы свяжемся с вами в течение рабочего дня.",
+  /** Карточка организации в Яндекс Картах: 130264019843 */
+  yandex: {
+    orgId: "130264019843",
+    cardUrl: "https://yandex.ru/maps/org/kamvek/130264019843/",
+    reviewsUrl: "https://yandex.ru/maps/org/kamvek/130264019843/reviews/",
+  },
 } as const;

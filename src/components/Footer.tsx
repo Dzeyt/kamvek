@@ -6,6 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useCallRequestModal } from "@/components/CallRequestModalContext";
+import { YandexRatingBadge } from "@/components/YandexReviews";
 import { CONTACTS } from "@/data/contacts";
 
 const TelegramIcon = (
@@ -101,6 +102,7 @@ export function Footer() {
           >
             Заказать звонок
           </button>
+          <YandexRatingBadge theme="dark" />
         </div>
 
         {/* Колонка 2: Навигация */}

@@ -5,7 +5,9 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArticleCard } from "@/components/ArticleCard";
 import { useCallRequestModal } from "@/components/CallRequestModalContext";
+import { YandexReviews } from "@/components/YandexReviews";
 import { ARTICLES } from "@/data/articles";
+import { CONTACTS } from "@/data/contacts";
 import { PORTFOLIO_ITEMS } from "@/data/portfolio";
 import { HOME_PORTFOLIO_PREVIEW_IDS, HOME_PORTFOLIO_PREVIEW_IDS_3COL } from "@/data/portfolio-order";
 import { SERVICES } from "@/data/services";
@@ -554,6 +556,41 @@ export function HomePageClient() {
               </motion.div>
             ))}
           </motion.div>
+        </div>
+      </section>
+
+      {/* ========== REVIEWS ========== */}
+      <section className="py-16 md:py-24 bg-background">
+        <div className="container grid gap-10 lg:grid-cols-[2fr_3fr] lg:gap-12 lg:items-start">
+          <motion.div
+            {...animationProps}
+            variants={fadeInUp}
+            className="text-center lg:text-left lg:sticky lg:top-[calc(var(--header-height)+2rem)]"
+          >
+            <h2
+              className="text-[30px] sm:text-3xl md:text-4xl font-semibold text-foreground mb-4"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Отзывы клиентов
+            </h2>
+            <p className="text-foreground-muted text-base sm:text-lg max-w-xl mx-auto lg:mx-0 lg:mb-8">
+              Нам пишут хозяева квартир и домов, мебельные мастерские и даже краеведческий музей.
+            </p>
+            <div className="hidden lg:block">
+              <p className="text-foreground text-base max-w-xl mb-6">
+                Заказывали у нас? Расскажите, как всё прошло, — это займёт пару минут.
+              </p>
+              <a
+                href={CONTACTS.yandex.reviewsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-accent text-accent rounded-md hover:bg-accent hover:text-foreground-on-dark transition-colors text-base font-medium"
+              >
+                Оставить отзыв
+              </a>
+            </div>
+          </motion.div>
+          <YandexReviews />
         </div>
       </section>
 
