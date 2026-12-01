@@ -184,5 +184,3 @@ export const ARTICLE_STOLESHNITSA: ArticleCopy = {
     "Мы — команда КАМВЕК. С 2007 года делаем изделия из натурального камня в собственном цехе в Воскресенске. Если не можете выбрать между мрамором, гранитом и кварцитом, приезжайте посмотреть слэбы вместе с нашим технологом. Или пришлите замер или чертёж — посчитаем стоимость заранее.",
   serviceCard: serviceCardByPath("/uslugi/stoleshnitsy"),
 };
-
-export const ARTICLES: ArticleCopy[] = [ARTICLE_STOLESHNITSA];

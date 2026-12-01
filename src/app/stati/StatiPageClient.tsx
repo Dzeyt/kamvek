@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { ArticleCard } from "@/components/ArticleCard";
-import { ARTICLES } from "@/data/article-stoleshnitsa";
+import { ARTICLES } from "@/data/articles";
 
 export function StatiPageClient() {
   return (

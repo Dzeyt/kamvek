@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArticleCard } from "@/components/ArticleCard";
 import { useCallRequestModal } from "@/components/CallRequestModalContext";
-import { ARTICLES } from "@/data/article-stoleshnitsa";
+import { ARTICLES } from "@/data/articles";
 import { PORTFOLIO_ITEMS } from "@/data/portfolio";
 import { HOME_PORTFOLIO_PREVIEW_IDS, HOME_PORTFOLIO_PREVIEW_IDS_3COL } from "@/data/portfolio-order";
 import { SERVICES } from "@/data/services";

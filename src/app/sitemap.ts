@@ -65,6 +65,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: `${baseUrl}/stati/kak-vybrat-podokonnik-iz-naturalnogo-kamnya`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
       url: `${baseUrl}/katalog-kamnya`,
       lastModified: new Date(),
       changeFrequency: "monthly",

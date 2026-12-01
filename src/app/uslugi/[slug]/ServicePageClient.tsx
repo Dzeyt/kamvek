@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "framer-motion";
 
 import { ArticleCard } from "@/components/ArticleCard";
 import { useCallRequestModal } from "@/components/CallRequestModalContext";
+import { ARTICLE_PODOKONNIK } from "@/data/article-podokonnik";
 import { ARTICLE_STOLESHNITSA } from "@/data/article-stoleshnitsa";
 import type { ServiceCopy } from "@/data/service-copy";
 
@@ -105,7 +106,7 @@ export function ServicePageClient({ copy, crumbLabel, photos }: Props) {
               </div>
             ))}
           </div>
-          {copy.slug === "stoleshnitsy" ? (
+          {copy.slug === "stoleshnitsy" || copy.slug === "podokonniki" ? (
             <div className="mt-16">
               <h2
                 className="text-2xl md:text-[30px] font-semibold text-foreground"
@@ -114,7 +115,11 @@ export function ServicePageClient({ copy, crumbLabel, photos }: Props) {
                 Полезно прочитать
               </h2>
               <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                <ArticleCard article={ARTICLE_STOLESHNITSA} titleAs="h3" clampLead />
+                <ArticleCard
+                  article={copy.slug === "stoleshnitsy" ? ARTICLE_STOLESHNITSA : ARTICLE_PODOKONNIK}
+                  titleAs="h3"
+                  clampLead
+                />
               </div>
             </div>
           ) : null}
