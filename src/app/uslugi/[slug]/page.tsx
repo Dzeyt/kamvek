@@ -14,6 +14,9 @@ const PHOTO_CATEGORY: Record<string, PortfolioCategory> = {
   "lestnitsy-i-stupeni": "Лестницы и ступени",
   kaminy: "Камины",
   stoleshnitsy: "Столешницы",
+  podokonniki: "Подоконники",
+  "oblicovka-sanuzlov": "Санузлы и хамамы",
+  fasady: "Входные группы",
 };
 
 type PageProps = {

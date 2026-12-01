@@ -13,7 +13,9 @@ export type PortfolioCategory =
   | "Барбекю"
   | "Санузлы и хамамы"
   | "Входные группы"
-  | "Социально значимые объекты";
+  | "Социально значимые объекты"
+  | "Раковины"
+  | "Фасады";
 
 export type PortfolioItem = {
   id: string;
@@ -42,14 +44,16 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "12ddd795-6edc-443f-9de9-04769999ddd0",
     "src": "/images/portfolio/all/12ddd795-6edc-443f-9de9-04769999ddd0.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "95ee9953-7a9c-42c7-9a8a-a341e7dfbea2",
     "src": "/images/portfolio/all/95ee9953-7a9c-42c7-9a8a-a341e7dfbea2.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -108,7 +112,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "72067cd8-9908-47cd-93fc-3a79b5efe079",
     "src": "/images/portfolio/all/72067cd8-9908-47cd-93fc-3a79b5efe079.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -122,14 +127,16 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "fullsizerender",
     "src": "/images/portfolio/all/fullsizerender.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "img_0095",
     "src": "/images/portfolio/all/img_0095.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -221,21 +228,24 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "src": "/images/portfolio/all/img_0910.jpg",
     "categories": [
       "Социально значимые объекты",
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "img_1010",
     "src": "/images/portfolio/all/img_1010.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "img_1012",
     "src": "/images/portfolio/all/img_1012.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -263,14 +273,16 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_1182",
     "src": "/images/portfolio/all/img_1182.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "img_1184",
     "src": "/images/portfolio/all/img_1184.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -298,7 +310,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_1299",
     "src": "/images/portfolio/all/img_1299.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -326,7 +339,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_1514",
     "src": "/images/portfolio/all/img_1514.jpg",
     "categories": [
-      "Входные группы"
+      "Входные группы",
+      "Фасады"
     ]
   },
   {
@@ -355,7 +369,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_1989",
     "src": "/images/portfolio/all/img_1989.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -376,7 +391,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_2275",
     "src": "/images/portfolio/all/img_2275.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -390,14 +406,16 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_2492",
     "src": "/images/portfolio/all/img_2492.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "img_2733",
     "src": "/images/portfolio/all/img_2733.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -534,7 +552,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_5216",
     "src": "/images/portfolio/all/img_5216.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -597,7 +616,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_6661",
     "src": "/images/portfolio/all/img_6661.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -660,7 +680,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_7394",
     "src": "/images/portfolio/all/img_7394.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -695,14 +716,16 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_7681",
     "src": "/images/portfolio/all/img_7681.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
     "id": "img_7917",
     "src": "/images/portfolio/all/img_7917.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -716,7 +739,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_7947",
     "src": "/images/portfolio/all/img_7947.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -790,7 +814,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_8557",
     "src": "/images/portfolio/all/img_8557.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -832,7 +857,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     "id": "img_8588",
     "src": "/images/portfolio/all/img_8588.jpg",
     "categories": [
-      "Санузлы и хамамы"
+      "Санузлы и хамамы",
+      "Раковины"
     ]
   },
   {
@@ -983,5 +1009,541 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       "Разное"
     ]
   },
-
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1223",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1223.jpg",
+    "categories": [
+      "Санузлы и хамамы",
+      "Раковины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1224",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1224.jpg",
+    "categories": [
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1225",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1225.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1226",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1226.jpg",
+    "categories": [
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1227",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1227.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1228",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1228.jpg",
+    "categories": [
+      "Социально значимые объекты",
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1229",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1229.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1230",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1230.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1231",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1231.jpg",
+    "categories": [
+      "Социально значимые объекты"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-31_1232",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-31_1232.jpg",
+    "categories": [
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-37_1233",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-37_1233.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-37_1234",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-37_1234.jpg",
+    "categories": [
+      "Раковины",
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-37_1236",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-37_1236.jpg",
+    "categories": [
+      "Входные группы",
+      "Фасады"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-37_1238",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-37_1238.jpg",
+    "categories": [
+      "Разное"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-37_1240",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-37_1240.jpg",
+    "categories": [
+      "Раковины",
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-37_1242",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-37_1242.jpg",
+    "categories": [
+      "Раковины",
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-44_1245",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-44_1245.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-44_1246",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-44_1246.jpg",
+    "categories": [
+      "Подоконники"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-44_1247",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-44_1247.jpg",
+    "categories": [
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-44_1250",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-44_1250.jpg",
+    "categories": [
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-44_1251",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-44_1251.jpg",
+    "categories": [
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-44_1252",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-44_1252.jpg",
+    "categories": [
+      "Социально значимые объекты",
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1253",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1253.jpg",
+    "categories": [
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1256",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1256.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1257",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1257.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1258",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1258.jpg",
+    "categories": [
+      "Разное"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1259",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1259.jpg",
+    "categories": [
+      "Санузлы и хамамы",
+      "Раковины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1260",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1260.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-50_1262",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-50_1262.jpg",
+    "categories": [
+      "Разное"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1263",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1263.jpg",
+    "categories": [
+      "Разное"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1265",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1265.jpg",
+    "categories": [
+      "Разное"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1266",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1266.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1267",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1267.jpg",
+    "categories": [
+      "Разное"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1269",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1269.jpg",
+    "categories": [
+      "Лестницы и ступени",
+      "Входные группы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1270",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1270.jpg",
+    "categories": [
+      "Лестницы и ступени",
+      "Входные группы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1271",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1271.jpg",
+    "categories": [
+      "Камины",
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-33-58_1272",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-33-58_1272.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1273",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1273.jpg",
+    "categories": [
+      "Раковины",
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1274",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1274.jpg",
+    "categories": [
+      "Подоконники"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1276",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1276.jpg",
+    "categories": [
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1277",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1277.jpg",
+    "categories": [
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1278",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1278.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1279",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1279.jpg",
+    "categories": [
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1280",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1280.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы",
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-03_1281",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-03_1281.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1283",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1283.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1284",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1284.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1285",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1285.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1287",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1287.jpg",
+    "categories": [
+      "Раковины",
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1288",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1288.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1289",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1289.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1291",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1291.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-08_1292",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-08_1292.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1293",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1293.jpg",
+    "categories": [
+      "Полы",
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1294",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1294.jpg",
+    "categories": [
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1295",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1295.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1296",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1296.jpg",
+    "categories": [
+      "Лестницы и ступени"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1297",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1297.jpg",
+    "categories": [
+      "Раковины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1298",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1298.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1299",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1299.jpg",
+    "categories": [
+      "Раковины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1301",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1301.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-14_1302",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-14_1302.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1303",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1303.jpg",
+    "categories": [
+      "Камины",
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1304",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1304.jpg",
+    "categories": [
+      "Раковины",
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1305",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1305.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1307",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1307.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1308",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1308.jpg",
+    "categories": [
+      "Камины",
+      "Полы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1309",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1309.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1310",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1310.jpg",
+    "categories": [
+      "Санузлы и хамамы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-20_1312",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-20_1312.jpg",
+    "categories": [
+      "Столешницы"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-26_1315",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-26_1315.jpg",
+    "categories": [
+      "Камины"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-26_1316",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-26_1316.jpg",
+    "categories": [
+      "Столешницы",
+      "Подоконники"
+    ]
+  },
+  {
+    "id": "2026-11__photo_2026-11-20_13-34-26_1321",
+    "src": "/images/portfolio/all/2026-11__photo_2026-11-20_13-34-26_1321.jpg",
+    "categories": [
+      "Лестницы и ступени",
+      "Полы"
+    ]
+  }
 ];
