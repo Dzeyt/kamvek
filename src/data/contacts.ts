@@ -18,7 +18,7 @@ export const CONTACTS = {
   },
   messengers: [
     { name: "Telegram", href: "https://t.me/RUSKamVek", label: "Написать в Telegram" },
-    { name: "MAX", href: "https://max.ru/join/NJK6TmxmGIaBY-l1ueA9-mT-MH0YuF3LDz_rX_fDL8A", label: "Написать в MAX" },
+    { name: "MAX", href: "https://max.ru/id5005045558_biz", label: "Написать в MAX" },
     { name: "VK", href: "https://vk.ru/kamenveka", label: "Написать ВКонтакте" },
   ],
   workingHours: "Пн–Вс: 9:00 – 21:00",
