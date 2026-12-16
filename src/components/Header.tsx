@@ -6,7 +6,6 @@ import { useEffect, useMemo, useState } from "react";
 import clsx from "clsx";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
-import { useCallRequestModal } from "@/components/CallRequestModalContext";
 import { CONTACTS } from "@/data/contacts";
 
 const HEADER_PHONES = CONTACTS.phones.slice(0, 2);
@@ -44,7 +43,6 @@ const NAV: NavItem[] = [
 
 export function Header() {
   const pathname = usePathname();
-  const { open } = useCallRequestModal();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [menuPath, setMenuPath] = useState(pathname);
   if (pathname !== menuPath) {
@@ -233,7 +231,7 @@ export function Header() {
               </nav>
 
               <div className="px-6 py-6 border-t border-marble-vein/30">
-                <div className="mb-4 flex flex-col items-center gap-2">
+                <div className="flex flex-col items-center gap-2">
                   {HEADER_PHONES.map((phone) => (
                     <a
                       key={phone.href}
@@ -245,12 +243,6 @@ export function Header() {
                     </a>
                   ))}
                 </div>
-                <button
-                  onClick={() => { open(); setMobileOpen(false); }}
-                  className="w-full px-5 py-4 rounded-md bg-accent text-foreground-on-dark hover:bg-accent-hover transition-colors font-medium"
-                >
-                  Заказать звонок
-                </button>
               </div>
             </motion.div>
           </div>
