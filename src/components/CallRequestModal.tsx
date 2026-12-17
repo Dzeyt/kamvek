@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { CONTACTS } from "@/data/contacts";
 
@@ -40,11 +41,12 @@ export function CallRequestModal({ open, onClose }: Props) {
   const [phone, setPhone] = useState("");
   const [comment, setComment] = useState("");
   const [honeypot, setHoneypot] = useState(""); // Honeypot field
+  const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const canSubmit = useMemo(() => {
-    return name.trim().length > 0 && isValidPhone(phone) && status !== "loading";
-  }, [name, phone, status]);
+    return name.trim().length > 0 && isValidPhone(phone) && consent && status !== "loading";
+  }, [name, phone, consent, status]);
 
   function handleNameChange(e: React.ChangeEvent<HTMLInputElement>) {
     const val = e.target.value;
@@ -59,6 +61,7 @@ export function CallRequestModal({ open, onClose }: Props) {
   useEffect(() => {
     if (!open) return;
     setStatus("idle");
+    setConsent(false);
   }, [open]);
 
   // Lock body scroll
@@ -85,6 +88,7 @@ export function CallRequestModal({ open, onClose }: Props) {
     setPhone("");
     setComment("");
     setHoneypot("");
+    setConsent(false);
   }
 
   async function handleSubmit(e: React.FormEvent) {
@@ -277,6 +281,28 @@ export function CallRequestModal({ open, onClose }: Props) {
                       tabIndex={-1}
                       autoComplete="off"
                     />
+                  </div>
+
+                  <div className="flex items-start gap-3 text-sm text-foreground-muted">
+                    <input
+                      id="modal-consent"
+                      type="checkbox"
+                      checked={consent}
+                      onChange={(e) => setConsent(e.target.checked)}
+                      className="mt-1 h-4 w-4 shrink-0 accent-accent"
+                    />
+                    <span>
+                      <label htmlFor="modal-consent" className="cursor-pointer">
+                        Даю согласие на{" "}
+                      </label>
+                      <Link
+                        href="/soglasie-na-obrabotku-personalnyh-dannyh"
+                        className="text-accent hover:underline"
+                        onClick={onClose}
+                      >
+                        обработку персональных данных
+                      </Link>
+                    </span>
                   </div>
 
                   <button

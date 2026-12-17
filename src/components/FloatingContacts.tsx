@@ -71,7 +71,11 @@ export function FloatingContacts() {
   }, [isOpen]);
 
   return (
-    <div ref={ref} className="fixed z-50 right-6 bottom-6 flex flex-col items-center gap-3">
+    <div
+      ref={ref}
+      className="fixed z-50 right-6 flex flex-col items-center gap-3"
+      style={{ bottom: "calc(1.5rem + var(--consent-bar, 0px))" }}
+    >
       <div
         className={`flex flex-col gap-3 items-center transition-all duration-200 ease-out ${
           isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2 pointer-events-none"

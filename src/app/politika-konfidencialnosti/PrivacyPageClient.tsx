@@ -1,6 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
+import { CONTACTS } from "@/data/contacts";
 
 export function PrivacyPageClient() {
   const shouldReduceMotion = useReducedMotion();
@@ -33,13 +35,12 @@ export function PrivacyPageClient() {
 
             <div className="bg-marble-light/60 rounded-lg p-5 text-sm space-y-1 border border-marble-vein/40">
               <p className="font-medium text-foreground">Реквизиты Оператора</p>
-              <p>ООО «Камвек»</p>
-              <p>ИНН: 5005045558 / КПП: 500501001</p>
-              <p>ОГРН: 1075005002148</p>
-              <p>Юридический адрес: 140200, Московская область, г. Воскресенск, ул. Гаражная, д. 1-А, этаж 1</p>
-              <p>Почтовый адрес: 140207, Московская область, г. Воскресенск, ПГТ Белоозерский, ул. Коммунальная, д. 21-А</p>
-              <p>E-mail: <a href="mailto:kamenveka@yandex.ru" className="text-accent hover:underline">kamenveka@yandex.ru</a></p>
-              <p>Телефон: <a href="tel:+79163805090" className="text-accent hover:underline">+7 (916) 380-50-90</a></p>
+              <p>{CONTACTS.requisites.name}</p>
+              <p>ИНН: {CONTACTS.requisites.inn} / КПП: {CONTACTS.requisites.kpp}</p>
+              <p>ОГРН: {CONTACTS.requisites.ogrn}</p>
+              <p>Юридический адрес: {CONTACTS.requisites.legalAddress}</p>
+              <p>E-mail: <a href={CONTACTS.email.href} className="text-accent hover:underline">{CONTACTS.email.display}</a></p>
+              <p>Телефон: <a href={CONTACTS.phones[0].href} className="text-accent hover:underline">{CONTACTS.phones[0].display}</a></p>
             </div>
 
             <h2
@@ -49,9 +50,16 @@ export function PrivacyPageClient() {
               1. Общие положения
             </h2>
             <p>
-              Использование Сайта означает согласие пользователя с настоящей политикой. Оператор
-              обрабатывает персональные данные в соответствии с Федеральным законом от 27.07.2006
-              № 152-ФЗ «О персональных данных».
+              Оператор обрабатывает персональные данные в соответствии с Федеральным законом от
+              27.07.2006 № 152-ФЗ «О персональных данных». Данные из формы заявки обрабатываем
+              только после отдельного согласия. Текст — на странице{" "}
+              <Link
+                href="/soglasie-na-obrabotku-personalnyh-dannyh"
+                className="text-accent hover:underline"
+              >
+                «Согласие на обработку персональных данных»
+              </Link>
+              .
             </p>
 
             <h2
@@ -65,6 +73,11 @@ export function PrivacyPageClient() {
               имя, номер телефона, адрес электронной почты и иные сведения, необходимые для связи
               и оказания услуг.
             </p>
+            <p>
+              На сайте стоит Яндекс Метрика, счётчик 110069807. Счётчик использует cookie и
+              вебвизор, чтобы собирать статистику визитов: сколько человек зашло и какие страницы
+              открывали. Счётчик включается только после кнопки «Принять» в плашке на сайте.
+            </p>
 
             <h2
               className="text-xl font-semibold text-foreground mt-8 mb-2"
@@ -74,8 +87,8 @@ export function PrivacyPageClient() {
             </h2>
             <p>
               Персональные данные используются для связи с пользователем, обработки заявок,
-              консультаций и заключения договоров. Данные не передаются третьим лицам без
-              согласия пользователя, за исключением случаев, предусмотренных законодательством РФ.
+              консультаций и заключения договоров. Заявка с формы уходит на почту Яндекса и в
+              Telegram. Telegram — сервис вне России, запросы идут на api.telegram.org.
             </p>
 
             <h2
@@ -99,8 +112,8 @@ export function PrivacyPageClient() {
             <p>
               Пользователь вправе запросить доступ к своим персональным данным, их уточнение,
               блокирование или уничтожение, направив письменный запрос по адресу:{" "}
-              <a href="mailto:kamenveka@yandex.ru" className="text-accent hover:underline">
-                kamenveka@yandex.ru
+              <a href={CONTACTS.email.href} className="text-accent hover:underline">
+                {CONTACTS.email.display}
               </a>
               .
             </p>
@@ -113,12 +126,12 @@ export function PrivacyPageClient() {
             </h2>
             <p>
               Оператор вправе вносить изменения в настоящую политику. Актуальная версия всегда
-              доступна на данной странице. Продолжая использовать Сайт после публикации изменений,
-              вы соглашаетесь с обновлённой политикой.
+              доступна на данной странице. Просмотр сайта согласием на обработку данных не
+              считается.
             </p>
 
             <p className="mt-8 text-foreground/60 text-xs">
-              ООО «Камвек» — ОГРН 1075005002148, ИНН 5005045558
+              {CONTACTS.requisites.name} — ОГРН {CONTACTS.requisites.ogrn}, ИНН {CONTACTS.requisites.inn}
             </p>
           </div>
         </div>

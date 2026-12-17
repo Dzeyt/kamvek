@@ -27,6 +27,15 @@ const MapPinIcon = () => (
   </svg>
 );
 
+const RequisitesIcon = () => (
+  <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+    <polyline points="14 2 14 8 20 8" />
+    <line x1="8" y1="13" x2="16" y2="13" />
+    <line x1="8" y1="17" x2="13" y2="17" />
+  </svg>
+);
+
 const ClockIcon = () => (
   <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <circle cx="12" cy="12" r="10" />
@@ -146,6 +155,20 @@ export function ContactsPageClient() {
                   </span>
                 </div>
               </a>
+
+              <div className="flex gap-4 rounded-xl border border-marble-vein/60 bg-surface p-5">
+                <span className="mt-0.5 text-gold"><RequisitesIcon /></span>
+                <div>
+                  <p className="text-xs font-medium uppercase tracking-wider text-foreground-muted mb-1">Реквизиты</p>
+                  <p className="text-foreground font-medium leading-snug">{CONTACTS.requisites.name}</p>
+                  <p className="mt-1 text-foreground leading-snug">
+                    ИНН {CONTACTS.requisites.inn}, ОГРН {CONTACTS.requisites.ogrn}
+                  </p>
+                  <p className="mt-1 text-foreground leading-snug">
+                    Юридический адрес: {CONTACTS.requisites.legalAddress}
+                  </p>
+                </div>
+              </div>
 
               <div className="group flex gap-4 rounded-xl border border-marble-vein/60 bg-surface p-5">
                 <span className="mt-0.5 text-gold"><PhoneIcon /></span>

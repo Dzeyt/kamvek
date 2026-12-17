@@ -148,7 +148,13 @@ export function Footer() {
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                 <circle cx="12" cy="10" r="3" />
               </svg>
-              <span>г. Воскресенск, <span className="whitespace-nowrap">ул. Гаражная,</span> <span className="whitespace-nowrap">д. 1-А</span></span>
+              <div className="leading-snug">
+                <span>г. Воскресенск, <span className="whitespace-nowrap">ул. Гаражная,</span> <span className="whitespace-nowrap">д. 1-А</span></span>
+                <p className="mt-1.5">
+                  {CONTACTS.requisites.name}, ИНН {CONTACTS.requisites.inn}, ОГРН {CONTACTS.requisites.ogrn}
+                </p>
+                <p className="mt-0.5">Юридический адрес: {CONTACTS.requisites.legalAddress}</p>
+              </div>
             </div>
             {CONTACTS.phones.map((phone) => (
               <a
