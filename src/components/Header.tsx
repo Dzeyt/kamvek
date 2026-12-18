@@ -91,7 +91,7 @@ export function Header() {
                 КАМВЕК
               </div>
               <div className="text-xs text-foreground-muted -mt-0.5 whitespace-nowrap">
-                Натуральный камень
+                Воскресенск
               </div>
             </div>
           </Link>
